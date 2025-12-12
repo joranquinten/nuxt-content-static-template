@@ -1,0 +1,28 @@
+{
+    "nav.Home": "Home",
+    "nav.Privacy": "Privacy",
+    "nav.Disclaimer": "Disclaimer",
+    "nav.TermsAndConditions": "Terms and Conditions",
+    "nav.available in": "Available in",
+    "legal.All rights reserved": "All rights reserved",
+    "legal.Company number": "Company number",
+    "actions": {
+        "cta": {
+            "requestCheck": "Request a free website check now!",
+            "contactUs": "Contact us"
+        }
+    },
+    "forms": {
+        "contact": {
+            "title": "Request a free website check",
+            "description": "Fill out the form below to request a free check of your website. We will review it and get back to you with our findings.",
+            "enter": "Please enter your",
+            "emailPlaceholder": "email address",
+            "urlPlaceholder": "website URL",
+            "namePlaceholder": "name",
+            "submitButton": "Request check",
+            "successMessage": "Thanks for reaching out to us! We will review your request and get back to you shortly.",
+            "errorMessage": "There was an error. Please try again later."
+        }
+    }
+}

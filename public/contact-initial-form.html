@@ -1,0 +1,28 @@
+<html>
+
+<body>
+    <form name="contact-initial" data-netlify="true" method="POST" action="/en?sent=true#lets-talk"
+        data-netlify-honeypot="bot-field">
+        <input type="hidden" name="form-name" value="contact-initial" />
+        <label for="bot-field">
+            Don't forget to fill this out:
+            <input name="bot-field" required />
+        </label>
+        <fieldset>
+            <label for="name">Name:</label>
+            <input type="text" name="name" required placeholder="Enter your name">
+        </fieldset>
+        <fieldset>
+            <label for="email">Email address:</label>
+            <input type="email" name="email" required placeholder="Enter your email address">
+        </fieldset>
+        <fieldset>
+            <label for="url">Website URL:</label>
+            <input type="text" name="url" placeholder="Enter your website URL">
+        </fieldset>
+        <input type="text" name="locale" value="" />
+        <button type="submit">Send</button>
+    </form>
+</body>
+
+</html>

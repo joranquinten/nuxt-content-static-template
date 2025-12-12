@@ -1,0 +1,28 @@
+{
+    "nav.Home": "Home",
+    "nav.Privacy": "Privacy",
+    "nav.Disclaimer": "Disclaimer",
+    "nav.TermsAndConditions": "Algemene Voorwaarden",
+    "nav.available in": "Beschikbaar in",
+    "legal.All rights reserved": "Alle rechten voorbehouden",
+    "legal.Company number": "KVK nummer",
+    "actions": {
+        "cta": {
+            "requestCheck": "Vraag een gratis websitecheck aan!",
+            "contactUs": "Neem contact met ons op"
+        }
+    },
+    "forms": {
+        "contact": {
+            "title": "Vraag een gratis websitecheck aan",
+            "description": "Vul het onderstaande formulier in om een gratis controle van uw website aan te vragen. We zullen het bekijken en u onze bevindingen teruggeven.",
+            "enter": "Voer alstublieft uw",
+            "emailPlaceholder": "e-mailadres",
+            "urlPlaceholder": "website-URL",
+            "namePlaceholder": "naam",
+            "submitButton": "Vraag check aan",
+            "successMessage": "Bedankt voor uw bericht! We zullen uw aanvraag bekijken en zo snel mogelijk contact met u opnemen.",
+            "errorMessage": "Er is een fout opgetreden. Probeer het later opnieuw."
+        }
+    }
+}
