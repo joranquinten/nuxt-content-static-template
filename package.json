@@ -1,6 +1,6 @@
 {
-  "name": "Nuxt 3 Website Template",
-  "version": "3.1.0",
+  "name": "website-template",
+  "version": "4.0.0",
   "private": true,
   "type": "module",
   "scripts": {
