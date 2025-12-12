@@ -23,7 +23,11 @@ to="https://www.kvk.nl/bestellen/#/73628603000041645065?origin=search"
 </template>
 
 <script setup lang="ts">
-import { name, version } from '@/package.json'
+const projectConfig = useProjectConfig()
+
+const name = projectConfig.site.name
+const version = projectConfig.version
+
 const { t } = useI18n()
 
 const currentYear = new Date().getFullYear();

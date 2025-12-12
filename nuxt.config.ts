@@ -1,5 +1,5 @@
 // https://nuxt.com/docs/api/configuration/nuxt-config
-import siteConfig from './site.config'
+import siteConfig from './project.config'
 
 // Helper function to generate routes for all locales
 function generateLocalizedRoutes(baseRoutes: string[]) {
@@ -75,7 +75,7 @@ export default defineNuxtConfig({
       ]
     }
   },
-  compatibilityDate: '2024-11-01',
+  compatibilityDate: '2025-07-15',
   devtools: { enabled: true },
   css: ['~/styles/main.css'],
   modules: [
@@ -88,7 +88,6 @@ export default defineNuxtConfig({
     '@nuxt/test-utils',
     '@nuxt/ui',
     '@nuxt/icon',
-    'nuxt-purgecss',
     '@nuxtjs/i18n',
     'nuxt-gtag',
     'nuxt-swiper',
@@ -103,7 +102,7 @@ export default defineNuxtConfig({
       redirectOn: 'root'
     },
     locales: siteConfig.i18n.locales,
-    langDir: 'locales/'
+    langDir: 'locales'
   },
   gtag: {
     id: siteConfig.analytics.googleAnalyticsId

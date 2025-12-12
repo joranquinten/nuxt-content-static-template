@@ -1,9 +1,10 @@
-import siteConfigRaw from '../site.config'
+import siteConfigRaw from '../../project.config'
 
 const siteConfig = siteConfigRaw as any
 
-export function useSiteConfig() {
+export function useProjectConfig() {
     return {
+        version: siteConfig.version,
         config: siteConfig,
         site: () => siteConfig.site,
         business: () => siteConfig.business,

@@ -1,4 +1,5 @@
 export default {
+    version: "1.0.0",
     site: {
         name: "Your Business Name",
         url: "https://yourwebsite.com",
