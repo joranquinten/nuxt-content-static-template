@@ -1,16 +1,16 @@
-/* main.css - 90s Tropical Vibrant Website Stylesheet */
+/* main.css - Generic Website Stylesheet */
 
 :root {
-/* Base colors - 90s tropical vibes */
---primary: oklch(0.55 0.20 285); /* Vibrant purple */
---accent: oklch(0.85 0.18 95); /* Bright tropical yellow */
---background: oklch(0.98 0.01 180); /* Clean white */
---color-white: oklch(0.98 0.01 180); /* Pure white */
---neutral: oklch(0.45 0.05 255); /* Neutral gray */
---soft-text: oklch(0.35 0.08 285); /* Deep purple text */
+/* Base colors - Generic neutral palette */
+--primary: #3b82f6; /* Blue */
+--accent: #10b981; /* Green */
+--background: #ffffff; /* White */
+--color-white: #ffffff; /* White */
+--neutral: #6b7280; /* Gray */
+--soft-text: #374151; /* Dark gray text */
 --light-text: var(--background);
---sea-green: oklch(0.70 0.15 165); /* Tropical sea green */
---hot-pink: oklch(0.75 0.25 330); /* 90s hot pink accent */
+--sea-green: #10b981; /* Green */
+--hot-pink: #ec4899; /* Pink */
 
 --breakpoint-mobile: 480px; /* Mobile devices */
 --breakpoint-tablet: 768px; /* Tablets */
@@ -25,14 +25,14 @@
 --color-link: var(--primary);        /* Links use same color with underline */
 --color-link-hover: var(--sea-green); /* Hover state uses sea green */
 
-/* Vibrant gradient options */
+/* Generic gradient options */
 --gradient-tropical: linear-gradient(135deg, var(--accent), var(--sea-green));
 --gradient-sunset: linear-gradient(135deg, var(--hot-pink), var(--accent));
 --gradient-warm-bg: linear-gradient(135deg, 
-  oklch(0.98 0.02 95) 0%, 
-  oklch(0.97 0.03 165) 25%, 
-  oklch(0.98 0.02 285) 50%, 
-  oklch(0.97 0.03 330) 75%);
+  #fef3c7 0%, 
+  #dbeafe 25%, 
+  #e9d5ff 50%, 
+  #fce7f3 75%);
 
   /* Spacing variables */
   --space-xs: 0.25rem;
@@ -65,14 +65,14 @@
   --border-radius-md: 8px;
   --border-radius-lg: 12px;
 
-  /* Tropical-themed shadows */
-  --shadow-sm: 0 2px 4px oklch(0.55 0.20 285 / 0.08);
-  --shadow-md: 0 4px 6px oklch(0.70 0.15 165 / 0.12);
-  --shadow-lg: 0 10px 15px oklch(0.55 0.20 285 / 0.15);
+  /* Generic shadows */
+  --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.08);
+  --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.12);
+  --shadow-lg: 0 10px 15px rgba(0, 0, 0, 0.15);
 
-  --shadow-inset-sm: inset 0 15px 10px -15px oklch(0.75 0.25 330 / 0.075);
-  --shadow-inset-md: inset 0 15px 10px -15px oklch(0.75 0.25 330 / 0.15);
-  --shadow-inset-lg: inset 0 15px 10px -15px oklch(0.75 0.25 330 / 0.3);
+  --shadow-inset-sm: inset 0 15px 10px -15px rgba(0, 0, 0, 0.075);
+  --shadow-inset-md: inset 0 15px 10px -15px rgba(0, 0, 0, 0.15);
+  --shadow-inset-lg: inset 0 15px 10px -15px rgba(0, 0, 0, 0.3);
 
   /* Transitions */
   --transition-fast: 150ms ease-in-out;
@@ -132,7 +132,7 @@ a {
 a:hover {
   color: var(--color-link-hover);
   border-bottom-color: var(--color-link-hover);
-  text-shadow: 0 1px 2px oklch(0.70 0.15 165 / 0.3);
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
 }
 
 h1, h2, h3, h4, h5, h6 {
@@ -141,7 +141,7 @@ h1, h2, h3, h4, h5, h6 {
   margin-block-start: var(--space-lg);
   line-height: 1.2;
   color: var(--primary);
-  text-shadow: 0 1px 3px oklch(0.85 0.18 95 / 0.2);
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
 }
 
 h2 > a {
